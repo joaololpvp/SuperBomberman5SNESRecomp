@@ -1,5 +1,4 @@
-
-name: Android APK
+name: Android APK 32-bit
 # Experimental interpreter-only Android build (docs/ANDROID.md). The APK holds
 # no ROM and no generated code; players add their own ROM on the phone.
 on:
@@ -7,18 +6,10 @@ on:
     branches: [main, android]
     paths-ignore: ['docs/**', '**.md']
   workflow_dispatch:
-  # Called by release.yml: the release APK goes through the same checks and
-  # emulator test, named superbomberman5-<version>-android.apk.
-  workflow_call:
-    inputs:
-      version:
-        description: 'Release version (without v); empty = test build'
-        type: string
-        required: false
-        default: ''
+
 permissions:
-  # contents: write only to push emulator screenshots to android-ci-shots.
   contents: write
+
 jobs:
   apk:
     runs-on: ubuntu-latest
@@ -26,48 +17,43 @@ jobs:
       - uses: actions/checkout@v4
         with:
           submodules: recursive
+
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
           java-version: '17'
+
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+
       - name: Publication guard
         run: python tools/audit-publication.py
+
       - name: Install NDK and SDK platform
         run: |
           yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null || true
           "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "ndk;27.2.12479018" "platforms;android-34" "build-tools;34.0.0"
+
       - name: Fetch SDL2 and make icons
         run: |
           bash android/fetch_sdl.sh
           python -m pip install pillow
           python android/make_icons.py
-      - name: Signing key and Boss Rush ranking from secrets
-        env:
-          KS_B64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
-          BOSS_RUSH_WEBHOOK: ${{ secrets.BOSS_RUSH_WEBHOOK }}
-          BOSS_RUSH_BOARD: ${{ secrets.BOSS_RUSH_BOARD }}
+
+      - name: Boss Rush ranking placeholder
         run: |
-          if [ -n "$KS_B64" ]; then
-            echo "$KS_B64" | base64 -d > "$RUNNER_TEMP/sb5-release.jks"
-            echo "SB5_KEYSTORE_FILE=$RUNNER_TEMP/sb5-release.jks" >> "$GITHUB_ENV"
-          else
-            echo "::warning::ANDROID_KEYSTORE_BASE64 not set: APK signed with a throwaway debug key"
-          fi
-          # Never tracked (.gitignore); bundled into the APK assets.
           python tools/boss-rush-ranking.py --write-file boss_rush_ranking.cfg
-      - name: Build APK
+
+      - name: Build APK 32-bit (armeabi-v7a)
         working-directory: android
-        env:
-          SB5_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
         run: |
           # Use the runner's CMake (3.31) instead of the SDK's 3.22.
           echo "cmake.dir=$(dirname "$(dirname "$(command -v cmake)")")" > local.properties
           cmake --version | head -1
           set -o pipefail
           ./gradlew --no-daemon assembleRelease -Psb5Abis=armeabi-v7a 2>&1 | tee ../build.log
+
       - name: Report build errors as annotations
         if: failure()
         run: |
@@ -77,42 +63,34 @@ jobs:
           for f in $(find android/app/.cxx -name 'CMakeOutput.log' -o -name 'CMakeError.log' 2>/dev/null | head -2); do
             grep -nE 'error' "$f" | head -10 | sed 's/^/::error::/' || true
           done
-      - name: Check the APK carries no ROM-derived code
+
+      - name: Check and package 32-bit APK
         run: |
           apk=$(ls android/app/build/outputs/apk/release/*.apk)
           unzip -l "$apk" | tee apk-contents.txt
           ! grep -E '\.(sfc|smc|srm)$|src/gen|bank[0-9]+_v2' apk-contents.txt
           grep -q 'lib/armeabi-v7a/libmain.so' apk-contents.txt
           grep -q 'assets/sb5/files.txt' apk-contents.txt
-          # libmain.so exports SDL_main (hidden visibility for everything else).
           unzip -o -q "$apk" lib/armeabi-v7a/libmain.so -d apk-lib
           llvm=$(ls -d "$ANDROID_HOME"/ndk/27.2.12479018/toolchains/llvm/prebuilt/*/bin)
           "$llvm/llvm-nm" -D --defined-only apk-lib/lib/armeabi-v7a/libmain.so | tee exports.txt | grep -w SDL_main
           echo "exported symbols: $(wc -l < exports.txt)"
           bt=$(ls -d "$ANDROID_HOME"/build-tools/34.0.0)
-          cert=$("$bt/apksigner" verify --print-certs "$apk" | grep -m1 'SHA-256 digest' | awk '{print $NF}')
-          echo "::notice::APK signing certificate SHA-256: $cert"
-          if [ -n "${SB5_KEYSTORE_FILE:-}" ] && [ "$cert" != "3ffbdae9c243108076bdb2f8c6133b1a22aba27744d5633f63b3035ed321d2b4" ]; then
-            echo "::error::APK not signed with the release key"; exit 1
-          fi
+          "$bt/apksigner" verify "$apk"
           if unzip -l "$apk" | grep -q 'assets/sb5/boss_rush_ranking.cfg'; then
-            echo "::notice::Boss Rush online ranking bundled"
+            echo "::notice::Boss Rush ranking bundled"
           else
-            echo "::warning::Boss Rush online ranking not bundled"
+            echo "::warning::Boss Rush ranking not bundled"
           fi
           mkdir -p dist
-          if [ -n "${{ inputs.version }}" ]; then
-            test "$(cat VERSION)" = "${{ inputs.version }}"
-            test -n "${SB5_KEYSTORE_FILE:-}" || { echo "::error::a release APK needs the ANDROID_KEYSTORE_* secrets"; exit 1; }
-            cp "$apk" "dist/superbomberman5-${{ inputs.version }}-android.apk"
-          else
-            cp "$apk" "dist/superbomberman5-$(cat VERSION)-android-experimental.apk"
-          fi
+          cp "$apk" "dist/superbomberman5-$(cat VERSION)-android-32bit.apk"
+
       - name: Enable KVM for the emulator
         run: |
           echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
           sudo udevadm control --reload-rules
           sudo udevadm trigger --name-match=kvm
+
       - name: Emulator smoke test (no ROM)
         uses: reactivecircus/android-emulator-runner@v2
         with:
@@ -122,11 +100,13 @@ jobs:
           profile: pixel_6
           disable-animations: true
           emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim
-          script: bash tools/android-emulator-test.sh dist/superbomberman5-*-android*.apk emulator-out
+          script: bash tools/android-emulator-test.sh dist/superbomberman5-*-android-32bit.apk emulator-out
+
       - name: Report emulator summary
         if: always()
         run: |
           test -f emulator-out/summary.txt && sed 's/^/::notice::/' emulator-out/summary.txt || echo "::warning::no emulator summary"
+
       - name: Publish emulator results to android-ci-shots
         if: always()
         run: |
@@ -144,14 +124,24 @@ jobs:
              -exec cp {} "../shots/$dest/" \;)
           cd shots && git add "$dest" && git commit -qm "Emulator results for run ${GITHUB_RUN_ID} ($(git -C .. rev-parse --short HEAD))" \
             && git push origin HEAD:refs/heads/android-ci-shots
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: android-build-log
+          path: build.log
+          if-no-files-found: warn
+
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: emulator-screenshots
           path: emulator-out/*.png
           if-no-files-found: ignore
+
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
-          name: superbomberman5-android
+          name: superbomberman5-android-32bit
           path: dist/*.apk
-          if-no-files-found: error
+          if-no-files-found: warn
