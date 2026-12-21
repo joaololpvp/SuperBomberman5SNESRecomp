@@ -32,7 +32,7 @@ android {
                           "-DCMAKE_CXX_FLAGS_RELEASE=-O3 -DNDEBUG -mfpu=neon -flto",
                           "-DCMAKE_SHARED_LINKER_FLAGS_RELEASE=-flto",
                           "-DSNESRECOMP_SDL_BACKEND=SDL2",
-                          "-DSNESRECOMP_FRAME_IMPL=LLE",
+                          "-DSNESRECOMP_FRAME_IMPL=HLE",
                           "-DSB5_INTERPRETER_ONLY=ON",
                           "-DBUILD_TESTING=OFF",
                           // Same lobby pin as the PC build of this version: crossplay.
