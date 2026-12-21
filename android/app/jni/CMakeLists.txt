@@ -2,6 +2,10 @@ cmake_minimum_required(VERSION 3.20)
 
 project(SuperBomberman5RecompAndroid C CXX)
 
+if(ANDROID_ABI STREQUAL "armeabi-v7a")
+    add_compile_options(-mfpu=neon)
+endif()
+
 # SDL2 source lives in ./SDL (pinned copy fetched by android/fetch_sdl.sh; it
 # is not committed). Builds libSDL2.so and exports the SDL2::SDL2 target the
 # game links against.
