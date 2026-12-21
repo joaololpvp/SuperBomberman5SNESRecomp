@@ -1,0 +1,2 @@
+ls: /sdcard/Android/data/io.github.mauriciosuporte.sb5recomp/files: Permission denied
+ls: /sdcard/Android/data/io.github.mauriciosuporte.sb5recomp/files/roms: Permission denied
