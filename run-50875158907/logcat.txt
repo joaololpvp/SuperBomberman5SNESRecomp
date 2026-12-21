@@ -1,0 +1,219 @@
+12-21 19:02:50.465  2690  2690 W dex2oat32: /apex/com.android.art/bin/dex2oat32 --zip-fd=7 --zip-location=base.apk --input-vdex-fd=-1 --output-vdex-fd=9 --oat-fd=8 --oat-location=/data/app/~~zmYjwQ_o27FdFUMOkRHCNg==/io.github.mauriciosuporte.sb5recomp-Sm1ITJf4WfNjy5cwmEYkBg==/oat/x86/base.odex --instruction-set=x86 --instruction-set-variant=x86 --instruction-set-features=default --runtime-arg -Xbootclasspath:/apex/com.android.art/javalib/core-oj.jar:/apex/com.android.art/javalib/core-libart.jar:/apex/com.android.art/javalib/core-icu4j.jar:/apex/com.android.art/javalib/okhttp.jar:/apex/com.android.art/javalib/bouncycastle.jar:/apex/com.android.art/javalib/apache-xml.jar:/system/framework/framework.jar:/system/framework/ext.jar:/system/framework/telephony-common.jar:/system/framework/voip-common.jar:/system/framework/ims-common.jar:/system/framework/framework-atb-backward-compatibility.jar --runtime-arg -Xms64m --runtime-arg -Xmx512m --updatable-bcp-packages-file=/system/etc/updatable-bcp-packages.txt --resolve-startup-const-strings=true --max-image-block-size=524288 --compiler-filter=speed-profile --swap-fd=10 --classpath-dir=/data/app/~~zmYjwQ_o27FdFUMOkRHCNg==/io.github.mauriciosuporte.sb5recomp-Sm1ITJf4WfNjy5cwmEYkBg== --class-loader-context=PCL[]{} --generate-mini-debug-info --compact-dex-level=none --runtime-arg -Xtarget-sdk-version:34 --runtime-arg -Xhidden-api-policy:enabled --compilation-reason=install
+12-21 19:02:50.496  2690  2690 I dex2oat32: /apex/com.android.art/bin/dex2oat32 --input-vdex-fd=-1 --output-vdex-fd=9 --updatable-bcp-packages-file=/system/etc/updatable-bcp-packages.txt --resolve-startup-const-strings=true --max-image-block-size=524288 --compiler-filter=speed-profile --classpath-dir=/data/app/~~zmYjwQ_o27FdFUMOkRHCNg==/io.github.mauriciosuporte.sb5recomp-Sm1ITJf4WfNjy5cwmEYkBg== --class-loader-context=PCL[]{} --generate-mini-debug-info --compact-dex-level=none --compilation-reason=install
+12-21 19:02:52.872   416   496 V installd: DexInv: --- END '/data/app/~~zmYjwQ_o27FdFUMOkRHCNg==/io.github.mauriciosuporte.sb5recomp-Sm1ITJf4WfNjy5cwmEYkBg==/base.apk' (success) ---
+12-21 19:02:53.452  1871  1871 I MediaProvider: Invalidating LocalCallingIdentity cache for package io.github.mauriciosuporte.sb5recomp. Reason: package android.intent.action.PACKAGE_ADDED
+12-21 19:02:53.453  1624  1624 I GsaVoiceInteractionSrv: O received Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.mauriciosuporte.sb5recomp flg=0x4000010 (has extras) }
+12-21 19:02:53.458   672   672 D AvrcpMediaPlayerList: Name of package changed: io.github.mauriciosuporte.sb5recomp
+12-21 19:02:53.761   481  1662 W PackageManager: Cannot suspend package "com.google.android.apps.nexuslauncher": contains the active launcher
+12-21 19:02:54.455   481   508 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=io.github.mauriciosuporte.sb5recomp/.SB5Activity} from uid 2000
+12-21 19:02:55.226   481   523 I ActivityManager: Start proc 3283:io.github.mauriciosuporte.sb5recomp/u0a167 for pre-top-activity {io.github.mauriciosuporte.sb5recomp/io.github.mauriciosuporte.sb5recomp.SB5Activity}
+12-21 19:02:55.544  3151  3257 I GAv4    :   adb shell setprop log.tag.GAv4 DEBUG
+12-21 19:02:55.693  3283  3283 V SDL     : Device: generic_x86_arm
+12-21 19:02:55.693  3283  3283 V SDL     : Model: sdk_gphone_x86
+12-21 19:02:55.693  3283  3283 V SDL     : onCreate()
+12-21 19:02:56.236  3283  3283 V SDL     : nativeSetupJNI()
+12-21 19:02:56.237  3283  3283 V SDL     : AUDIO nativeSetupJNI()
+12-21 19:02:56.238  3283  3283 V SDL     : CONTROLLER nativeSetupJNI()
+12-21 19:02:56.685   481   521 D ArtManagerInternalImpl: /data/misc/iorapd/com.google.android.apps.nexuslauncher/821/com.google.android.apps.nexuslauncher.NexusLauncherActivity/compiled_traces/compiled_trace.pb doesn't exist
+12-21 19:02:56.687   481   521 I ActivityTaskManager: Displayed com.google.android.apps.nexuslauncher/.NexusLauncherActivity: +2s710ms
+12-21 19:02:56.712  3283  3283 V SDL     : onStart()
+12-21 19:02:56.938  3283  3283 V SDL     : onResume()
+12-21 19:02:57.163  3283  3283 V SDL     : surfaceCreated()
+12-21 19:02:57.163  3283  3283 V SDL     : surfaceChanged()
+12-21 19:02:57.163  3283  3283 V SDL     : Window size: 2274x1017
+12-21 19:02:57.163  3283  3283 V SDL     : Device size: 2400x1080
+12-21 19:02:57.199  3283  3400 V SDL     : Running main function SDL_main from library /data/app/~~zmYjwQ_o27FdFUMOkRHCNg==/io.github.mauriciosuporte.sb5recomp-Sm1ITJf4WfNjy5cwmEYkBg==/lib/arm/libmain.so
+12-21 19:02:57.200  3283  3400 V SDL     : nativeRunMain()
+12-21 19:02:57.821  1101  2281 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.mauriciosuporte.sb5recomp flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-21 19:02:57.823  1101  3145 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.mauriciosuporte.sb5recomp flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-21 19:02:57.927  3283  3283 V SDL     : onWindowFocusChanged(): true
+12-21 19:02:58.035  3283  3400 I SB5     : joysticks: 0
+12-21 19:02:58.160  3283  3400 I SB5     : extracted 31 bundled files to /storage/emulated/0/Android/data/io.github.mauriciosuporte.sb5recomp/files
+12-21 19:02:58.230  3283  3400 I SB5     : extracted 31 bundled files to /data/data/io.github.mauriciosuporte.sb5recomp/files
+12-21 19:02:58.729  3106  3130 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-21 19:02:58.729  3106  3130 E libc    : Access denied finding property "service.adb.tls.port"
+12-21 19:02:58.794  3283  3400 V SDL     : setOrientation() requestedOrientation=6 width=2400 height=1080 resizable=true hint=LandscapeLeft LandscapeRight
+12-21 19:02:58.831  3283  3283 V SDL     : surfaceChanged()
+12-21 19:02:58.831  3283  3283 V SDL     : Window size: 2400x1080
+12-21 19:02:58.831  3283  3283 V SDL     : Device size: 2400x1080
+12-21 19:02:59.037  1339  3158 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.mauriciosuporte.sb5recomp flg=0x4000010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-21 19:02:59.039  1339  3142 I FontsPackageChangeOp: Package io.github.mauriciosuporte.sb5recomp has no metadata
+12-21 19:02:59.114  1339  3158 I ChromeSync: [Persistence,AffiliationManager] One of affiliation or grouping data for android://tO1dvUhoXuspVasG0GdcTuw_XPubzdoLtQ6AO2AlzbohoQrpNRnnZrsgQw8f6OKxNFa7KOCWRxHZurNC0sImzg==@io.github.mauriciosuporte.sb5recomp/ was not found. Marking affiliation data as stale...
+12-21 19:02:59.440  3283  3492 I SB5     : update check: local=3.2.3 latest=3.2.3 newer=0 apk=https://github.com/MauricioSuporte/SuperBomberman5SNESRecomp/releases/download/v3.2.3/superbomberman5-3.2.3-android.apk
+12-21 19:03:00.321   360   360 E SurfaceFlinger: [SurfaceView - io.github.mauriciosuporte.sb5recomp/io.github.mauriciosuporte.sb5recomp.SB5Activity#0] rejecting buffer: bufWidth=2274, bufHeight=1017, front.active_legacy.{w=2400, h=1080}
+12-21 19:03:01.536   481   521 W system_server: Failed to determine oat file name for dex location /data/app/~~zmYjwQ_o27FdFUMOkRHCNg==/io.github.mauriciosuporte.sb5recomp-Sm1ITJf4WfNjy5cwmEYkBg==/base.apk: Dalvik cache directory does not exist
+12-21 19:03:01.536   481   521 D ArtManagerInternalImpl: /data/misc/iorapd/io.github.mauriciosuporte.sb5recomp/30203/io.github.mauriciosuporte.sb5recomp.SB5Activity/compiled_traces/compiled_trace.pb doesn't exist
+12-21 19:03:01.536   481   521 I ActivityTaskManager: Displayed io.github.mauriciosuporte.sb5recomp/.SB5Activity: +3s390ms
+12-21 19:03:02.278   909   961 D ModelWriter: 	at com.android.launcher3.model.ModelWriter.deleteItemsFromDatabase(SourceFile:4)
+12-21 19:03:02.278   909   961 D ModelWriter: 	at com.android.launcher3.model.BaseModelUpdateTask.deleteAndBindComponentsRemoved(SourceFile:2)
+12-21 19:03:02.278   909   961 D ModelWriter: 	at com.android.launcher3.model.PackageUpdatedTask.execute(SourceFile:158)
+12-21 19:03:02.278   909   961 D ModelWriter: 	at com.android.launcher3.model.BaseModelUpdateTask.run(SourceFile:2)
+12-21 19:03:03.942  3106  3363 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-21 19:03:03.943  3106  3363 E libc    : Access denied finding property "service.adb.tls.port"
+12-21 19:03:04.528  3106  3555 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-21 19:03:04.528  3106  3555 E libc    : Access denied finding property "service.adb.tls.port"
+12-21 19:03:07.598  3106  3137 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-21 19:03:07.598  3106  3137 E libc    : Access denied finding property "service.adb.tls.port"
+12-21 19:03:09.553  3106  3301 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-21 19:03:09.554  3106  3301 E libc    : Access denied finding property "service.adb.tls.port"
+12-21 19:03:10.633  3106  3363 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-21 19:03:10.634  3106  3363 E libc    : Access denied finding property "service.adb.tls.port"
+12-21 19:03:12.902  4032  4063 E GEL_DELAYED_EVENT_DEBUG: Failed delayed event dispatch, no dispatchers.
+12-21 19:03:13.169  3106  3363 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-21 19:03:13.169  3106  3363 E libc    : Access denied finding property "service.adb.tls.port"
+12-21 19:03:13.748  4168  4192 I GAv4    :   adb shell setprop log.tag.GAv4 DEBUG
+12-21 19:03:16.244  3106  4285 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-21 19:03:16.245  3106  4285 E libc    : Access denied finding property "service.adb.tls.port"
+12-21 19:03:18.783  4542  4542 I GAv4    :   adb shell setprop log.tag.GAv4 DEBUG
+12-21 19:03:18.995  4567  4567 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-21 19:03:19.046  4567  4567 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-21 19:03:19.046  4567  4567 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-21 19:03:19.046  4567  4567 I AndroidRuntime: Using default boot image
+12-21 19:03:19.046  4567  4567 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-21 19:03:19.046  4567  4567 I AndroidRuntime: Leaving lock profiling enabled
+12-21 19:03:19.046  4567  4567 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-21 19:03:19.566  4590  4590 I CAR.ComponentInitRcvr: Setting ComponentInfo{com.google.android.projection.gearhead/com.google.android.apps.auto.carservice.gmscorecompat.FirstActivityImpl} in Gearhead to: enabled
+12-21 19:03:19.892  3106  3907 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-21 19:03:19.892  3106  3907 E libc    : Access denied finding property "service.adb.tls.port"
+12-21 19:03:19.899  4567  4567 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-21 19:03:21.181  4567  4567 D AndroidRuntime: Shutting down VM
+12-21 19:03:21.670  4752  4787 E GEL_DELAYED_EVENT_DEBUG: Failed delayed event dispatch, no dispatchers.
+12-21 19:03:21.728  3106  3408 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-21 19:03:21.728  3106  3408 E libc    : Access denied finding property "service.adb.tls.port"
+12-21 19:03:22.581   481   522 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.mauriciosuporte.sb5recomp flg=0x4000010 (has extras) } to com.google.android.packageinstaller/com.android.packageinstaller.PackageInstalledReceiver
+12-21 19:03:22.581   481   522 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.mauriciosuporte.sb5recomp flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-21 19:03:22.581   481   522 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.mauriciosuporte.sb5recomp flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+12-21 19:03:22.581   481   522 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.mauriciosuporte.sb5recomp flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-21 19:03:22.581   481   522 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.mauriciosuporte.sb5recomp flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-21 19:03:22.581   481   522 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.mauriciosuporte.sb5recomp flg=0x4000010 (has extras) } to com.google.android.ims/.receivers.RcsAutoStartReceiver
+12-21 19:03:24.323  3106  3408 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-21 19:03:24.324  3106  3408 E libc    : Access denied finding property "service.adb.tls.port"
+12-21 19:03:25.112  3106  3907 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-21 19:03:25.112  3106  3907 E libc    : Access denied finding property "service.adb.tls.port"
+12-21 19:03:26.464  3106  3301 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-21 19:03:26.464  3106  3301 E libc    : Access denied finding property "service.adb.tls.port"
+12-21 19:03:27.753  3106  4285 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-21 19:03:27.753  3106  4285 E libc    : Access denied finding property "service.adb.tls.port"
+12-21 19:03:28.969   909   961 D ModelWriter: 	at com.android.launcher3.model.ModelWriter.deleteItemsFromDatabase(SourceFile:4)
+12-21 19:03:28.969   909   961 D ModelWriter: 	at com.android.launcher3.model.BaseModelUpdateTask.deleteAndBindComponentsRemoved(SourceFile:2)
+12-21 19:03:28.969   909   961 D ModelWriter: 	at com.android.launcher3.model.PackageUpdatedTask.execute(SourceFile:158)
+12-21 19:03:28.969   909   961 D ModelWriter: 	at com.android.launcher3.model.BaseModelUpdateTask.run(SourceFile:2)
+12-21 19:03:28.984  3106  3907 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-21 19:03:28.985  3106  3907 E libc    : Access denied finding property "service.adb.tls.port"
+12-21 19:03:31.989  3106  4285 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-21 19:03:31.989  3106  4285 E libc    : Access denied finding property "service.adb.tls.port"
+12-21 19:03:33.566  3106  4285 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-21 19:03:33.566  3106  4285 E libc    : Access denied finding property "service.adb.tls.port"
+12-21 19:03:34.160  5184  5225 E GEL_DELAYED_EVENT_DEBUG: Failed delayed event dispatch, no dispatchers.
+12-21 19:03:36.198  3106  4285 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-21 19:03:36.238  3106  4285 E libc    : Access denied finding property "service.adb.tls.port"
+12-21 19:03:36.361  5320  5320 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-21 19:03:36.363  5320  5320 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-21 19:03:36.363  5320  5320 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-21 19:03:36.363  5320  5320 I AndroidRuntime: Using default boot image
+12-21 19:03:36.363  5320  5320 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-21 19:03:36.363  5320  5320 I AndroidRuntime: Leaving lock profiling enabled
+12-21 19:03:36.363  5320  5320 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-21 19:03:36.778  5320  5320 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-21 19:03:36.805  5320  5320 D AndroidRuntime: Shutting down VM
+12-21 19:03:36.819  5320  5353 I AndroidRuntime: NOTE: attach of thread 'Binder:5320_2' failed
+12-21 19:03:36.986  3283  3283 V SDL     : onPause()
+12-21 19:03:37.055  3283  3283 V SDL     : onWindowFocusChanged(): false
+12-21 19:03:37.057  3283  3283 V SDL     : nativeFocusChanged()
+12-21 19:03:37.424  3283  3283 V SDL     : surfaceDestroyed()
+12-21 19:03:37.428  3283  3283 V SDL     : nativePause()
+12-21 19:03:38.145  5393  5393 D Documents: shouldRestrictStorageAccessFramework = true, packageName = io.github.mauriciosuporte.sb5recomp
+12-21 19:03:39.138  5447  5497 I GAv4    :   adb shell setprop log.tag.GAv4 DEBUG
+12-21 19:03:40.567  3283  3283 V SDL     : onStop()
+12-21 19:03:42.321   481  1841 W PackageManager: Cannot suspend package "com.google.android.apps.nexuslauncher": contains the active launcher
+12-21 19:03:43.969  5795  5795 I GAv4    :   adb shell setprop log.tag.GAv4 DEBUG
+12-21 19:03:43.977  5816  5816 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-21 19:03:43.981  5816  5816 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-21 19:03:43.981  5816  5816 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-21 19:03:43.981  5816  5816 I AndroidRuntime: Using default boot image
+12-21 19:03:43.981  5816  5816 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-21 19:03:43.981  5816  5816 I AndroidRuntime: Leaving lock profiling enabled
+12-21 19:03:43.981  5816  5816 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-21 19:03:44.118  5816  5816 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-21 19:03:45.166  5816  5816 D AndroidRuntime: Shutting down VM
+12-21 19:03:45.845  5958  5958 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-21 19:03:45.847  5958  5958 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-21 19:03:45.847  5958  5958 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-21 19:03:45.847  5958  5958 I AndroidRuntime: Using default boot image
+12-21 19:03:45.847  5958  5958 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-21 19:03:45.847  5958  5958 I AndroidRuntime: Leaving lock profiling enabled
+12-21 19:03:45.847  5958  5958 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-21 19:03:45.929  5958  5958 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-21 19:03:47.270  5958  5958 D AndroidRuntime: Shutting down VM
+12-21 19:03:47.803  5995  5995 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-21 19:03:47.811  5995  5995 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-21 19:03:47.811  5995  5995 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-21 19:03:47.811  5995  5995 I AndroidRuntime: Using default boot image
+12-21 19:03:47.811  5995  5995 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-21 19:03:47.811  5995  5995 I AndroidRuntime: Leaving lock profiling enabled
+12-21 19:03:47.811  5995  5995 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-21 19:03:47.867  5995  5995 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-21 19:03:48.905  5995  5995 D AndroidRuntime: Shutting down VM
+12-21 19:03:49.478  6012  6012 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-21 19:03:49.487  6012  6012 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-21 19:03:49.487  6012  6012 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-21 19:03:49.487  6012  6012 I AndroidRuntime: Using default boot image
+12-21 19:03:49.487  6012  6012 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-21 19:03:49.487  6012  6012 I AndroidRuntime: Leaving lock profiling enabled
+12-21 19:03:49.487  6012  6012 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-21 19:03:49.567  6012  6012 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-21 19:03:49.571  6012  6012 D AndroidRuntime: Shutting down VM
+12-21 19:03:53.040  6036  6036 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-21 19:03:53.042  6036  6036 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-21 19:03:53.042  6036  6036 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-21 19:03:53.042  6036  6036 I AndroidRuntime: Using default boot image
+12-21 19:03:53.042  6036  6036 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-21 19:03:53.042  6036  6036 I AndroidRuntime: Leaving lock profiling enabled
+12-21 19:03:53.042  6036  6036 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-21 19:03:53.089  6036  6036 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-21 19:03:54.129  6036  6036 D AndroidRuntime: Shutting down VM
+12-21 19:03:54.618  6055  6055 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-21 19:03:54.619  6055  6055 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-21 19:03:54.619  6055  6055 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-21 19:03:54.619  6055  6055 I AndroidRuntime: Using default boot image
+12-21 19:03:54.619  6055  6055 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-21 19:03:54.619  6055  6055 I AndroidRuntime: Leaving lock profiling enabled
+12-21 19:03:54.619  6055  6055 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-21 19:03:54.666  6055  6055 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-21 19:03:55.708  6055  6055 D AndroidRuntime: Shutting down VM
+12-21 19:03:56.208  6131  6131 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-21 19:03:56.209  6131  6131 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-21 19:03:56.209  6131  6131 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-21 19:03:56.209  6131  6131 I AndroidRuntime: Using default boot image
+12-21 19:03:56.209  6131  6131 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-21 19:03:56.209  6131  6131 I AndroidRuntime: Leaving lock profiling enabled
+12-21 19:03:56.209  6131  6131 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-21 19:03:56.259  6131  6131 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-21 19:03:56.268  6131  6131 D AndroidRuntime: Shutting down VM
+12-21 19:03:59.730  6148  6148 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-21 19:03:59.732  6148  6148 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-21 19:03:59.732  6148  6148 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-21 19:03:59.732  6148  6148 I AndroidRuntime: Using default boot image
+12-21 19:03:59.732  6148  6148 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-21 19:03:59.732  6148  6148 I AndroidRuntime: Leaving lock profiling enabled
+12-21 19:03:59.732  6148  6148 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-21 19:03:59.779  6148  6148 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-21 19:04:00.807  6148  6148 D AndroidRuntime: Shutting down VM
+12-21 19:04:01.292  6166  6166 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-21 19:04:01.293  6166  6166 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-21 19:04:01.293  6166  6166 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-21 19:04:01.293  6166  6166 I AndroidRuntime: Using default boot image
+12-21 19:04:01.293  6166  6166 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-21 19:04:01.293  6166  6166 I AndroidRuntime: Leaving lock profiling enabled
+12-21 19:04:01.293  6166  6166 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-21 19:04:01.348  6166  6166 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-21 19:04:02.376  6166  6166 D AndroidRuntime: Shutting down VM
+12-21 19:04:02.859  6182  6182 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-21 19:04:02.860  6182  6182 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-21 19:04:02.860  6182  6182 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-21 19:04:02.860  6182  6182 I AndroidRuntime: Using default boot image
+12-21 19:04:02.860  6182  6182 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-21 19:04:02.860  6182  6182 I AndroidRuntime: Leaving lock profiling enabled
+12-21 19:04:02.861  6182  6182 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-21 19:04:02.914  6182  6182 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-21 19:04:02.917  6182  6182 D AndroidRuntime: Shutting down VM

@@ -1,0 +1,17 @@
+12-21 19:04:33.129  6376  6376 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-21 19:04:33.130  6376  6376 I AndroidRuntime: Using default boot image
+12-21 19:04:33.130  6376  6376 I AndroidRuntime: Leaving lock profiling enabled
+12-21 19:04:33.177  6376  6376 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-21 19:04:33.183  6376  6376 D AndroidRuntime: Shutting down VM
+12-21 19:04:37.416  6408  6439 I SB5     : joysticks: 0
+12-21 19:04:38.414  6408  6442 I SB5     : update check: local=3.2.3 latest=3.2.3 newer=0 apk=https://github.com/MauricioSuporte/SuperBomberman5SNESRecomp/releases/download/v3.2.3/superbomberman5-3.2.3-android.apk
+12-21 19:04:51.340  6492  6492 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-21 19:04:51.349  6492  6492 I AndroidRuntime: Using default boot image
+12-21 19:04:51.349  6492  6492 I AndroidRuntime: Leaving lock profiling enabled
+12-21 19:04:51.429  6492  6492 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-21 19:04:52.457  6492  6492 D AndroidRuntime: Shutting down VM
+12-21 19:04:53.084  6510  6510 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-21 19:04:53.100  6510  6510 I AndroidRuntime: Using default boot image
+12-21 19:04:53.100  6510  6510 I AndroidRuntime: Leaving lock profiling enabled
+12-21 19:04:53.258  6510  6510 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-21 19:04:54.295  6510  6510 D AndroidRuntime: Shutting down VM
